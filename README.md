@@ -1,4 +1,7 @@
 # minecraft-ida-database
+在未来，仓库可能会分发 **Binary Ninja 或 Ghidra 数据库**而不是 IDA 数据库  
+_In the future, the repository may distribute **Binary Ninja or Ghidra databases** instead of IDA databases._
+
 Releases 中的 i64 文件大多数需要使用 **IDA 9.1 或更高版本** 打开，最低分析版本为 IDA 9.0，最高分析版本为 IDA 9.3  
 _The i64 files in the releases mostly need to be opened with **IDA 9.1 or above**; the minimum analysis version is IDA 9.0, and the maximum analysis version is IDA 9.3._  
 
