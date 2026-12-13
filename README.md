@@ -5,15 +5,21 @@ _In the future, the repository may distribute **Binary Ninja or Ghidra databases
 Releases 中的 i64 文件大多数需要使用 **IDA 9.1 或更高版本** 打开，最低分析版本为 IDA 9.0，最高分析版本为 IDA 9.3  
 _The i64 files in the releases mostly need to be opened with **IDA 9.1 or above**; the minimum analysis version is IDA 9.0, and the maximum analysis version is IDA 9.3._  
 
-~~服务端的 i64 文件来自 [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/)~~  
-_~~The server's i64 files come from [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/)~~_  
-你也可以从 [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/) 下载其他版本的服务端 i64 文件  
-_You can also download other versions of the server's i64 files from [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/)_  
+部分服务端的 i64 文件来自 [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/)  
+_A part of server's i64 files come from [FloppyDolphin57's database](https://www.mediafire.com/folder/ammda8wfvbw9x/)_
 
 1503Dev 与 Microsoft 和 Mojang Studios 无从属关系  
 _1503Dev is not affiliated with Microsoft or Mojang Studios_  
 1503Dev/minecraft-ida-database 未经 Mojang 许可且与 Mojang 无关  
 _1503Dev/minecraft-ida-database is not approved by Mojang and is not associated with Mojang_  
+
+### 感谢
+_Acknowledgements_
+
+| | | |
+|---|---|---|
+| [Hex-Rays](https://hex-rays.com/) | <img src="https://hex-rays.com/hubfs/logo.svg" alt="Hex-Rays Logo" width="256"> & <img src="https://github.com/HexRaysSA/rax/blob/2bd2bb5b25e55b84de856803fc01f28008800708/assets/ida.png?raw=true" alt="IDA Pro Logo" width="64"> | 提供逆向工具<br>_Provides reverse engineering tools_ |
+| [Relic Inc](https://altare.global/) | <img src="https://altare.global/images/ag-wordmark.svg" alt="Relic Inc Logo" width="64"> & <img src="https://altare.gg/logo.png" alt="Altare Logo" width="32"> | 提供计算服务<br>_Provides computing services_ |
 
 Releases 中的版本排序不一定是按从新到旧排列的  
 _The version sorting in Releases is not necessarily from newest to oldest_  
@@ -21,6 +27,7 @@ _The version sorting in Releases is not necessarily from newest to oldest_
 _Below are the Tags sorted from newest to oldest (Netease version sorted in chronological order)_
 
 ## 1.26
+- [1.26.60.4](https://github.com/1503Dev/minecraft-ida-database/releases/tag/1.26.60.4)
 - [1.26.52.3](https://github.com/1503Dev/minecraft-ida-database/releases/tag/1.26.52.3)
 - [1.26.51.1](https://github.com/1503Dev/minecraft-ida-database/releases/tag/1.26.51.1)
 - [1.26.50.4](https://github.com/1503Dev/minecraft-ida-database/releases/tag/1.26.50.4)  
